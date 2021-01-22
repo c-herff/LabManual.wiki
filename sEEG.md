@@ -1,4 +1,4 @@
 # sEEG experiments
-Backend LSL
+Backend [LSL](https://github.com/sccn/labstreaminglayer)
 
 Plotting of brains with img_pipe
