@@ -1,4 +1,6 @@
 # sEEG experiments
 Backend [LSL](https://github.com/sccn/labstreaminglayer)
 
-Plotting of brains with img_pipe
+To visualize electrodes, we co-register pre-surgical MR (T1-weighted) and post-surgical CT images. This is done using [img_pipe](https://https://github.com/ChangLabUcsf/img_pipe)
+
+Jeremy (former lab-member) wrote a tutorial on how to get it running on google-cloud servers.
