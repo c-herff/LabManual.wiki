@@ -1,5 +1,7 @@
 # Labmanual of the Neurotech group @Maastricht University
 
+We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!
+
 * If you're new to the group, go [here](https://github.com/c-herff/LabManual/wiki/Getting-started).
 
 * We work in python alot, to see something about our environment, go [here](python).
