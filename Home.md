@@ -10,4 +10,8 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 * There is a lot of organizational stuff to take care of. Check some it out [here](orga).
 
+* [Academic life](academia) reading list.
+
+* [Conferences](conferences) we like to attend.
+
 
