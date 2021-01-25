@@ -16,7 +16,7 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 * [Conferences](conferences) we like to attend.
 
-* Data management
+* [Data management](data)
 
 * [Authorship and Open Science](openScience)
 
