@@ -16,6 +16,10 @@ https://bcisociety.org/bci-meeting/
 accepts 4-page papers which are PubMed indexed
 October 28 - November 4st in Mexico
 https://embc.embs.org/2021/
+
+# Ideas
+To get most out of conferences. Here are a few ides:
+https://scicomm.plos.org/2018/07/24/how-to-get-the-most-out-of-a-scientific-conference/
 * SfN, Society for Neuroscience Meeting
 accepts abstracts
 Abstract Submission Dates: July 6-15, 2021
