@@ -23,7 +23,7 @@ Meeting Dates: November 13-17, 2021
 Chicago
 https://www.sfn.org/meetings
 
-# Ideas
+## Ideas
 To get most out of conferences. Here are a few ides:
 https://scicomm.plos.org/2018/07/24/how-to-get-the-most-out-of-a-scientific-conference/
 
