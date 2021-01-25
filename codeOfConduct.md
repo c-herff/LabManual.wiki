@@ -6,4 +6,4 @@ We will not tolerate intimidation, stalking, following, unwanted photography or 
 
 If you notice someone being harassed, or are harassed yourself, tell one of the PIs immediately. Ifone of the PIs is the cause of your concern, then reach out to the department chair or another trusted faculty member in the department.
 
-* Shamelessly stolen from Mariam Aly's lab manual*
+*Shamelessly stolen from Mariam Aly's lab manual*
