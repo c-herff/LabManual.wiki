@@ -5,10 +5,10 @@
 We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!
 
 * [Getting started](https://github.com/c-herff/LabManual/wiki/Getting-started) - **click here if you're new**!
-* Our regular meetings can be found [here](meetings).
-* Find out who your [colleagues](Colleagues) are 
-* [Forms and documents](forms)
-* There is a lot of organizational stuff to take care of. Check some it out [here](Organization).
+* [Meetings](meetings) - Regular meetings can be found here.
+* [Colleagues](Colleagues)- Find out who you are working with!
+* [Organization & Administration](Organization) - Stuff to take care of and useful links!
+* [Forms and documents](forms) - 
 
 ### Measurements and technical setup
 
