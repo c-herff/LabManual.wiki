@@ -1,11 +1,11 @@
 # TODO: EDIT
 
 ### PIs
-Pieter kubben - Neurosurgeon
-Christian Herff - Assistent Professor
+* Dr. Pieter kubben - Neurosurgeon
+* Dr. Christian Herff - Assistent Professor
 
 ### PhD Students
-Jeroen Habets - aDBS
-Sophocles Goulis - Hippocampal decision making
-Maarten Ottenhoff - Movement decoding
-Maxime Verwoert - 
+* Sophocles Goulis - Hippocampal decision making
+* Jeroen Habets - aDBS
+* Maarten Ottenhoff - Movement decoding
+* Maxime Verwoert - 
