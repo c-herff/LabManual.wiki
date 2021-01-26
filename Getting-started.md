@@ -6,4 +6,11 @@ Our secretary is Rachel Capponi ( secr-neuroscience at maastrichtuniversity.nl )
 
 * Getting Access to
    * Slack
+   * VPN ( https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaVPNconnection )
+   * Wifi including Eduroam ( https://www.maastrichtuniversity.nl/support/ict-services/manuals-and-information )
+   * Printing ( https://www.maastrichtuniversity.nl/support/ict-services/manuals-and-information )
    * Fileserver (see [Data management](data))
+
+Make sure to attend the weekly [meetings](meetings).
+
+It's good to be findable, log into your [MyUM account](https://www.maastrichtuniversity.nl/my_um). Click on "My Account" top right and then edit your profile. Mention that you're a PhD student, what you're working on and who you're working with.
