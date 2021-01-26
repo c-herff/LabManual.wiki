@@ -16,6 +16,6 @@ It might be helpful to understand the different faculties, schools and research 
 * Division 2 - Mental Health
 * Division 3 - Neuroscience. <-- You are here.
 
-To make it more complicated, you're part of the neurosurgery group, which is a strong collaboration with the [Maastricht University Medical Center+](https://www.mumc.nl/en) (MUMC+). note that MUMC+ used called Academisch ziekenhuis Maastricht (AzM), so you know these are the same thing.
+To make it more complicated, you're part of the neurosurgery group, which is a strong collaboration with the [Maastricht University Medical Center+](https://www.mumc.nl/en) (MUMC+). Note that MUMC+ used called Academisch ziekenhuis Maastricht (AzM), so you know these are the same thing.
 
 To make this more practical, you can affiliate yourselve as: _"Department of neurosurgery, School for Mental health and Neuroscience, Maastricht university"_. For internal registration you can often just use MHeNs, div 3.
