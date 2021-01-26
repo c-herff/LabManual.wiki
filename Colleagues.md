@@ -1,4 +1,4 @@
-# TODO: EDIT
+TODO: Complete topics, affiliations, anything else
 
 ### PIs
 * Dr. Pieter kubben - Neurosurgeon
