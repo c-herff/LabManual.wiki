@@ -1,13 +1,7 @@
-Home
-***
-Getting Started
-
-Colleagues
-
-Organization & Administration
-
-Data management
-
-Academic life
-
-Conferences
+[Home](Home)  
+[Getting Started](Getting started)  
+[Colleagues](Colleagues)  
+[Organization & Administration](Organization)  
+[Data management](data)  
+[Conferences](conferences)  
+[Academic life](academia)  
