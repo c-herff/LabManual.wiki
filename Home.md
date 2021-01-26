@@ -2,7 +2,7 @@
 
 We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!
 
-* [Getting started](https://github.com/c-herff/LabManual/wiki/Getting-started).
+* [Getting started](https://github.com/c-herff/LabManual/wiki/Getting-started), click here if you're new!
 
 * Our regular meetings can be found [here](meetings).
 
