@@ -8,7 +8,7 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 * [Meetings](meetings) - Regular meetings can be found here.
 * [Colleagues](Colleagues)- Find out who you are working with.
 * [Organization & Administration](Organization) - Stuff to take care of and useful links.
-* [Forms and documents](forms) - 
+* [Forms and documents](forms)
 
 ### Measurements and technical setup
 
@@ -20,8 +20,8 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 * [Academic life](academia) - A reading list.
 * [Conferences](conferences) - we like to attend.
-* [Collaborators](collabs) - 
-* [Authorship and Open Science](openScience) - 
+* [Collaborators](collabs)
+* [Authorship and Open Science](openScience)
 
 ### Rules and regulations
 
