@@ -6,6 +6,8 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 * Our regular meetings can be found [here](meetings).
 
+* Find out who your colleagues are [here](Colleagues)
+
 * We work in python alot, to see something about our environment, go [here](python).
 
 * More info about the [sEEG](sEEG) recordings.
