@@ -6,9 +6,9 @@ Our secretary is Rachel Capponi ( secr-neuroscience at maastrichtuniversity.nl )
 
 * Getting Access to
    * Slack
-   * VPN ( https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaVPNconnection )
-   * Wifi including Eduroam ( https://www.maastrichtuniversity.nl/support/ict-services/manuals-and-information )
-   * Printing ( https://www.maastrichtuniversity.nl/support/ict-services/manuals-and-information )
+   * [Wifi, UMnet & Eduroam](https://www.maastrichtuniversity.nl/support/ict-services/manuals-and-information)
+   * [VPN](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaVPNconnection)
+   * [Printing](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-Printing)
    * Fileserver (see [Data management](data))
 
 Make sure to attend the weekly [meetings](meetings).
