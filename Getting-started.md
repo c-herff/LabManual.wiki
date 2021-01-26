@@ -1,11 +1,15 @@
-# Starting in the Neurotech group
-
 Welcome, we're really happy to have you. To get things started, here is a list of things that might help you.
 
-Our secretary is Rachel Capponi ( secr-neuroscience at maastrichtuniversity.nl ), she will take care of things, like your employee card, an office for you to sit in (should we ever do that again), keys and so on. She will also add you to the relevant mailing lists.
+### General information
 
-* Getting Access to
+Our secretary is Rachel Capponi (e-mail: secr-neuroscience at maastrichtuniversity.nl). She will take care that you get an Employee card, an office and a key. She will also add you to the relevant mailing list.
+There are many places to get information, make sure to look [here](Organizaion & Administration) for an overview
+
+### Getting Access
+We use a variety of software and services, listed here
+
    * Slack
+   * Zoom - Use your university e-mail to get access to the universities licence
    * [Wifi](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaWiFiconnection)
    * [VPN](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaVPNconnection)
    * [Printing](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-Printing)
