@@ -11,6 +11,7 @@ Collection of python tutorials:
 *  Case Studies in Neural Data Analysis
 https://elifesciences.org/labs/f779833b/python-for-the-practicing-neuroscientist-an-online-educational-resource
 
+* Simple GUIs with TKinter https://realpython.com/python-gui-tkinter/
 
 ### Version control
 Version control is a really good idea. We use git.
