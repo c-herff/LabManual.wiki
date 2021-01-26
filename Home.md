@@ -1,30 +1,29 @@
 # Labmanual of the Neurotech group @Maastricht University
 
+### General information
+
 We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!
 
 * [Getting started](https://github.com/c-herff/LabManual/wiki/Getting-started) - **click here if you're new**!
-
 * Our regular meetings can be found [here](meetings).
-
 * Find out who your [colleagues](Colleagues) are 
-
-* We work in python alot, to see something about our environment, go [here](python).
-
-* More info about the [sEEG](sEEG) recordings.
-
 * [Forms and documents](forms)
+* There is a lot of organizational stuff to take care of. Check some it out [here](Organization).
 
-* There is a lot of organizational stuff to take care of. Check some it out [here](orga).
+### Measurements and technical setup
 
-* [Academic life](academia) reading list.
+* [Programming](python) - We work in python alot, find out about our environment here.
+* [sEEG Recordings](sEEG) - Info about the measurements using sEEG electrodes.
+* [Data management](data) - How to acquire, save and process data.
 
-* [Conferences](conferences) we like to attend.
+### Academic
 
-* [Collaborators](collabs)
+* [Academic life](academia) - A reading list.
+* [Conferences](conferences) - we like to attend.
+* [Collaborators](collabs) - 
+* [Authorship and Open Science](openScience) - 
 
-* [Data management](data)
+### Rules and regulations
 
-* [Authorship and Open Science](openScience)
-
-[Code of conduct](codeOfConduct)
+* [Code of conduct](codeOfConduct)
 
