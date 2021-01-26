@@ -1,5 +1,5 @@
 [Home](Home)  
-[Getting Started](Getting started)  
+[Getting Started](https://github.com/c-herff/LabManual/wiki/Getting-started)  
 [Colleagues](Colleagues)  
 [Organization & Administration](Organization)  
 [Data management](data)  
