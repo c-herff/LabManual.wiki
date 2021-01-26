@@ -3,7 +3,7 @@
 A good and easy way to install python environments is [Anaconda](anaconda.com/products/individual).
 
 This includes jupyter notebooks and a full python distribution.
-There is a lot of good python IDEs. Christian uses Visual Studio Code ( https://code.visualstudio.com/ ).
+There is a lot of good python IDEs. Christian and Maarten use Visual Studio Code ( https://code.visualstudio.com/ ).
 
 Collection of python tutorials:
 * https://www.codecademy.com/learn/learn-python-3
