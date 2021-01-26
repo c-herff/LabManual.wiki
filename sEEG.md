@@ -1,4 +1,14 @@
 # sEEG experiments
+We conduct intracranial EEG experiments with patients that are implanted with the electrodes for the treatment of epilepsy. The electrodes are implanted by a neurosurgeon (for example Pieter) and remain implanted for up to three weeks. During this period, patients just wait to have enough seizures to reliably identify the seizure origin and determine whether it is a candidate for resection. We piggyback on this procedure and conduct experiments with these patients during that waiting period. By making the experiments as fun as possible, we ensure VERY high compliance and participation rates.
+
+[This article](https://link.springer.com/article/10.1007/s00701-017-3242-9) by Pieter and others describes the procedure.
+
+Read this [great study](https://www.nature.com/articles/s41593-018-0108-2?WT.feed_name=subjects_electroencephalography-eeg) about intracranial EEG in general.
+
+In [this article](https://www.frontiersin.org/articles/10.3389/fnins.2020.00123/full) we describe why we believe sEEG is awesome for BCI.
+
+We also really like [this article](https://www.nature.com/articles/nrn3241) about the different signals measured with electric neural recordings.
+
 To synchronize recordings between neural data and experiment design, we use [LabStreamingLayer](https://github.com/sccn/labstreaminglayer) as our Backend. LSL also allows us to synchonize other modalities, such as microphone recordings, video recordings and even eyetrackers, as well.
 
 Experiments are usually implemented in python, even though LSL supports a lot of different programming languages. For simple experiments, we often use [tkinter](https://docs.python.org/3/library/tkinter.html) (tutorial [here](https://realpython.com/python-gui-tkinter/)). Check out https://github.com/c-herff/LSL-Experiments for some example experiments. This [script](https://github.com/c-herff/LSL-Experiments/blob/master/receiveMarkers.py) connects to a marker stream and prints them out and is used for debugging. For more complex experiments, we have used Unity in the past.
