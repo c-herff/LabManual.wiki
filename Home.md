@@ -10,6 +10,8 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 * More info about the [sEEG](sEEG) recordings.
 
+* [Forms and documents](forms)
+
 * There is a lot of organizational stuff to take care of. Check some it out [here](orga).
 
 * [Academic life](academia) reading list.
