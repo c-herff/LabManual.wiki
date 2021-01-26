@@ -1,5 +1,3 @@
-## Organization
-
 A list of useful locations for a variety of administrative goals:
 
 * [IMAR](https://imar.maastrichtuniversity.nl:446/FHML-s/Hoofdmenu.asp) - Plan your holidays
