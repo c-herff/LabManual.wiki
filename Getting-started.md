@@ -17,7 +17,7 @@ We use a variety of software and services, listed here
    * For all ICT-related guides and contacts, [click here](https://www.maastrichtuniversity.nl/support/ict-services/manuals-and-information)
 
 ### Meetings to attend
-We have several meetings which you're required to attend, [find them here.](meetings).
+We have several meetings which you're required to attend, [find them here](meetings).
 
 ### Visibility
 It's good to be findable, log into your [MyUM account](https://www.maastrichtuniversity.nl/my_um). Click on "My Account" top right and then edit your profile. Mention that you're a PhD student, what you're working on and who you're working with.
