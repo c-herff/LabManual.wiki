@@ -1,4 +1,4 @@
-TODO: Complete topics, affiliations, anything else
+TODO: Complete people, topics, affiliations, anything else
 
 ### PIs
 * Dr. Pieter kubben - Neurosurgeon
@@ -9,3 +9,6 @@ TODO: Complete topics, affiliations, anything else
 * Jeroen Habets - aDBS
 * Maarten Ottenhoff - Movement decoding
 * Maxime Verwoert - 
+
+### Master Students
+* 
