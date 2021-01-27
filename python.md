@@ -13,6 +13,11 @@ https://elifesciences.org/labs/f779833b/python-for-the-practicing-neuroscientist
 
 * Simple GUIs with TKinter https://realpython.com/python-gui-tkinter/
 
+### Data visualization
+Visualizing your results and data is absolutely crucial for scientific progress. 
+* Matplotlib can create beautiful figures in python.
+* [Fundamentals of data visualization](https://clauswilke.com/dataviz/index.html) is a very good read.
+
 ### Version control
 Version control is a really good idea. We use git.
 
