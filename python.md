@@ -15,7 +15,7 @@ https://elifesciences.org/labs/f779833b/python-for-the-practicing-neuroscientist
 
 ### Data visualization
 Visualizing your results and data is absolutely crucial for scientific progress. 
-* Matplotlib can create beautiful figures in python.
+* [Matplotlib](https://matplotlib.org/) can create beautiful figures in python.
 * [Fundamentals of data visualization](https://clauswilke.com/dataviz/index.html) is a very good read.
 
 ### Version control
