@@ -1,6 +1,7 @@
 ### Administration
 A list of useful locations for a variety of administrative goals:
 
+* [VPN] (http://fhmloisrv1501.unimaas.nl/ls/handleidingen/VistaVPN.pdf) - Connect with UM VPN to access library/journals/IMAR/etc.
 * [IMAR](https://imar.maastrichtuniversity.nl:446/FHML-s/Hoofdmenu.asp) - Plan and register your holidays (UM-VPN required)
 * [MyUM](https://myum.unimaas.nl/) - Personal information, salary statements and reimbursements.
 * [PhDTrack](https://mhens.track.maastrichtuniversity.nl/Public/login) - As PhD student, you're required to write a project proposal and track progress over time, you can do so here.
