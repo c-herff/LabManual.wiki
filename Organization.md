@@ -11,6 +11,11 @@ A list of useful locations for a variety of administrative goals:
 
 ! If you can't access the webpage, make sure to login to the university network via the VPN
 
+### Courses for PhD students
+As Phd student, you're required to spent 10% of our hours on education. Therefore you need to follow the [introduction to PBL course](https://www.maastrichtuniversity.nl/meta/389838/introduction-problem-based-learning)
+
+Doing clinical-related and/or WMO research? Then you also need to [complete the eBROK](https://nfu-ebrok.nl/). Discuss with your (co-)promotor for applying and reimbursments.
+
 ### Organizational structure
 It might be helpful to understand the different faculties, schools and research groups.
 [Maastricht university](https://www.maastrichtuniversity.nl/) (MU), as any university, consists of different [faculties](https://www.maastrichtuniversity.nl/about-um/faculties) and we are located under the [Faculty of health, medicine and life sciences](https://www.maastrichtuniversity.nl/about-um/faculties/faculty-health-medicine-and-life-sciences) (FHML). FHML then houses different [research schools](https://www.maastrichtuniversity.nl/about-um/faculties/health-medicine-and-life-sciences/research/schools) where we are affiliated to the [School for Mental Health and Neuroscience](https://mhens.mumc.maastrichtuniversity.nl/mhens-school-mental-health-and-neuroscience-1) (MHeNs). MHeNs houses three different research lines:
