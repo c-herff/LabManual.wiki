@@ -17,7 +17,7 @@ https://bcisociety.org/bci-meeting/
 * Engineering in Medicine and Biology Conference
 accepts 4-page papers which are PubMed indexed
 October 28 - November 4st in Mexico
-https://embc.embs.org/2021/
+https://embc.embs.org/2021/ (also technical papers on DBS, wearables, etc!)
 * SfN, Society for Neuroscience Meeting
 accepts abstracts
 Abstract Submission Dates: July 6-15, 2021
