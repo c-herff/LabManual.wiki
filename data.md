@@ -7,3 +7,6 @@ We have a folder for each participant. Patients recorded in Kempenhaeghe are pre
 The img_pipe folder contains the aligned MR and CT images for visualizing as well as some screenshots of the locations and a electrodes.mat file with the anatomical labeling. 
 
 To transfer larger data, we can use https://surffilesender.nl/
+
+
+To publish publicly available data, use [DataverseNL](https://dataverse.nl), login with your MU-log in.
