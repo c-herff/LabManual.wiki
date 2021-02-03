@@ -1,5 +1,8 @@
 TODO: Complete people, topics, affiliations, anything else
 
+### Head of department
+* Prof. dr. Yasin Temel - Head of clinical department of Neurosurgery MUMC+, Professor of Experimental Neurosurgery
+
 ### PIs
 * Dr. Pieter kubben - Neurosurgeon
 * Dr. Christian Herff - Assistent Professor
