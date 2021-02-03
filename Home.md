@@ -21,6 +21,7 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 * [Academic life](academia) - A reading list.
 * [Conferences](conferences) - we like to attend.
 * [Collaborators](collabs)
+* [Exchanges and going abroad](abroad)
 * [Authorship and Open Science](openScience)
 
 ### Rules and regulations
