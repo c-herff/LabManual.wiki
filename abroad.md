@@ -8,6 +8,7 @@ Another reason to not start overthinking this too late, is the fact you need to 
 Funding sources:
 * [Wil Weg](https://www.wilweg.nl/english-information?icn=metanavigatie&ici=english-information) - Search engine for scholarships and travel grants from Dutch organisations.
 * [ZonMW](https://www.zonmw.nl/en/research-and-results/translational-research/) - Large Dutch governmental grants are rewarded via ZonMW. But they also have many smaller (travel) grants.
+* [YERUN](https://www.yerun.eu) - Maastricht University is part of a research netwerk of young universities, small travel grants are awarded yearly to visit other groups within the netwerk.
 * [Parkinson Vereniging](https://www.parkinson-vereniging.nl/subsidieaanvragen) - The Dutch Parkinson patients association rewards small travel grants for internships or courses abroad, unfortunately info is in Dutch.
 * [DrieLichten Foundation](https://www.stichtingdedrielichten.nl) - Biomedical travel grant, again info in Dutch.
 * Also check Hersenstichting, EpilepsieFonds, etc.
