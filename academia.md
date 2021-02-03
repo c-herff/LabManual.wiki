@@ -1,5 +1,7 @@
 # Academia
 
+* Why the command line is awesome: https://www.nature.com/articles/d41586-021-00263-0
+
 * How to write a literature review:
 https://www.nature.com/articles/d41586-020-03422-x
 
