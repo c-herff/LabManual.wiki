@@ -2,10 +2,9 @@
 We collect a list of conferences we like to go to here:
 
 ## Parkinson - DBS (more clinically, DBS orientated)
-* European Society for Stereotactic and Functional  Neurosurgery
-accepts abstracts
-8-11 September 2021
-http://www.essfncongress.org/
+* [European Society for Stereotactic and Functional  Neurosurgery](http://www.essfncongress.org/),
+8-11 September 2021, Marseille (FR), abstract deadline: 20 May 2021 Midnight (CEST)
+
 * [Movement Disorders Society Conference](https://www.movementdisorders.org/MDS/International-Congress.htm), 2021, virtual congress: https://www.mdscongress.org/Congress-2021.htm 
 * [World Federation of Neurosurgeons](www.wfns.org), 2021: XVII WFNS WORLD CONGRESS OF NEUROSURGERY
 (29/8/2021 - 3/9/2021) / Bogota, Colombia (https://www.wfns.org/events/14/wfns-events/210/xvii-wfns-world-congress-of-neurosurgery)
