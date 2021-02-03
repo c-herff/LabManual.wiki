@@ -1,8 +1,8 @@
 ### Administration
 A list of useful locations for a variety of administrative goals:
 
-* [VPN](http://fhmloisrv1501.unimaas.nl/ls/handleidingen/VistaVPN.pdf) - Connect with UM VPN to access library/journals/IMAR/etc.
-* [IMAR](https://imar.maastrichtuniversity.nl:446/FHML-s/Hoofdmenu.asp) - Plan and register your holidays (UM-VPN required)
+* [VPN](http://fhmloisrv1501.unimaas.nl/ls/handleidingen/VistaVPN.pdf) - Connect with MU VPN to access library/journals/IMAR/etc.
+* [IMAR](https://imar.maastrichtuniversity.nl:446/FHML-s/Hoofdmenu.asp) - Plan and register your holidays (MU-VPN required)
 * [MyUM](https://myum.unimaas.nl/) - Personal information, salary statements and reimbursements.
 * [PhDTrack](https://mhens.track.maastrichtuniversity.nl/Public/login) - As PhD student, you're required to write a project proposal and track progress over time, you can do so here.
 * [Intranet](https://intranet.maastrichtuniversity.nl/en) - Looking for more information? Try intranet.
@@ -12,11 +12,11 @@ A list of useful locations for a variety of administrative goals:
 
 ### Organizational structure
 It might be helpful to understand the different faculties, schools and research groups.
-[Maastricht university](https://www.maastrichtuniversity.nl/), as any university, consists of different [faculties](https://www.maastrichtuniversity.nl/about-um/faculties) and we are located under the [Faculty of health, medicine and life sciences](https://www.maastrichtuniversity.nl/about-um/faculties/faculty-health-medicine-and-life-sciences) (FHML). FHML then houses different [research schools](https://www.maastrichtuniversity.nl/about-um/faculties/health-medicine-and-life-sciences/research/schools) where we are affiliated to the [School for Mental Health and Neuroscience](https://mhens.mumc.maastrichtuniversity.nl/mhens-school-mental-health-and-neuroscience-1) (MHeNs). MHeNs houses three different research lines:
+[Maastricht university](https://www.maastrichtuniversity.nl/) (MU), as any university, consists of different [faculties](https://www.maastrichtuniversity.nl/about-um/faculties) and we are located under the [Faculty of health, medicine and life sciences](https://www.maastrichtuniversity.nl/about-um/faculties/faculty-health-medicine-and-life-sciences) (FHML). FHML then houses different [research schools](https://www.maastrichtuniversity.nl/about-um/faculties/health-medicine-and-life-sciences/research/schools) where we are affiliated to the [School for Mental Health and Neuroscience](https://mhens.mumc.maastrichtuniversity.nl/mhens-school-mental-health-and-neuroscience-1) (MHeNs). MHeNs houses three different research lines:
 * Division 1 - Cognitive Neuropsychiatry & Clinical neuroscience
 * Division 2 - Mental Health
 * Division 3 - Neuroscience. <-- You are here.
 
-To make it more complicated, you're part of the neurosurgery group, which is a strong collaboration with the [Maastricht University Medical Center+](https://www.mumc.nl/en) (MUMC+). Note that MUMC+ used called Academisch ziekenhuis Maastricht (AzM), so you know these are the same thing.
+To make it more complicated, you're part of the MU neurosurgery group, which is also part of the [Maastricht University Medical Center+](https://www.mumc.nl/en) (MUMC+). Note that MUMC+ is the name for the combined institute including the UM and the academisch ziekenhuis (academic hospital) Maastricht (azM). Since 'MUMC+' is used to promote ourselves to the outside world, but the legal institution is still azM, you will see both names coming by. Don't worry, this is a technical story, but then at least you have heard of it.
 
-To make this more practical, you can affiliate yourselve as: _"Department of neurosurgery, School for Mental health and Neuroscience, Maastricht university"_. For internal registration you can often just use MHeNs, div 3.
+To make this more practical, you can affiliate yourselve as: _"Department of neurosurgery, School for Mental Health and Neuroscience, Maastricht University"_. For internal registration you can often just use MHeNs, div 3.
