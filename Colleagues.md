@@ -6,7 +6,7 @@ TODO: Complete people, topics, affiliations, anything else
 
 ### PhD Students
 * Sophocles Goulis - Hippocampal decision making
-* Jeroen Habets - aDBS
+* Jeroen Habets - Wearable sensing for aDBS/ DBS-PREDICT
 * Maarten Ottenhoff - Movement decoding
 * Maxime Verwoert - 
 
