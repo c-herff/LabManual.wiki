@@ -8,6 +8,10 @@
 
 **[Data management](data)**
 
+**[Summer Schools](summerschool)**
+
 **[Conferences](conferences)**  
 
 **[Academic life](academia)**  
+
+
