@@ -14,4 +14,6 @@
 
 **[Academic life](academia)**  
 
+**[Period Abroad](abroad)**
+
 
