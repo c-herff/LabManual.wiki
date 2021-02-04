@@ -27,4 +27,4 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 ### Rules and regulations
 
 * [Code of conduct](codeOfConduct)
-* [Editing the wiki](Editing the Wiki)
+* [Editing the wiki](UpdateWiki)
