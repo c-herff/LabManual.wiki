@@ -10,6 +10,7 @@ We use a variety of software and services, listed here
 
    * Slack
    * Zoom - Use your university e-mail to get access to the universities licence
+   * [Microsoft Office](https://www.maastrichtuniversity.nl/support/ict-services/software/get-office-365-free) - Check the link to download/activate a full free Office package with your UM-account.
    * [Wifi](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaWiFiconnection)
    * [VPN](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaVPNconnection)
    * [Printing](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-Printing)
