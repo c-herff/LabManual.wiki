@@ -5,6 +5,8 @@ Welcome, we're really happy to have you. To get things started, here is a list o
 Our secretary is Rachel Capponi (e-mail: secr-neuroscience at maastrichtuniversity.nl). She will take care that you get an employee card, a desk and an office key. She will also add you to the relevant mailing list.
 There are many places to get information, make sure to look [here](Organization) for an overview.
 
+Once you've been with us for a couple of months, try to fill out this [questionnaire](clarifyingPHD) and discuss it with your supervisor.
+
 ### Getting Access
 We use a variety of software and services, listed here
 
