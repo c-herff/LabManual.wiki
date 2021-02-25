@@ -23,5 +23,8 @@ https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833
 * Structuring Papers
 https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
 
+* Ideas for sharing jupyter notebooks
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007007
+
 * Writing tips
 http://www.dansimons.com/resources/Simons_on_writing_1.5.pdf
