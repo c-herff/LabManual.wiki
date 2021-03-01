@@ -1,7 +1,7 @@
 # Meetings
 
 ## Group meetings
-Our regular group meetings are on Thursdays 11am. Currently via Zoom. You can find all log in info in the slack channels.
+Our regular group meetings are on Thursdays 11am. Currently via Zoom. You can find all login info in the slack channels.
 
 In these weekly meetings, we each present one slide, about our medium term goals and current progress. Ideally, your slide can spark some discussion. Maybe some analysis you're currently running? A new plot, ...
 
