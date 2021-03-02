@@ -33,5 +33,14 @@ http://www.dansimons.com/resources/Simons_on_writing_1.5.pdf
 
 ## Coffee
 * [Fixed Gear Coffee](https://fixedgearcoffee.com): Great coffee, bananabread, and must-see if you are into cycling.
+* [KOFFIE Joost & Maartje](https://www.wijmakenkoffie.nl): Hip coffee place
+* Coffeelovers: Plein 1992 and in St. Pieter, good coffee.
 
-## Lunch
+## Take away lunch
+* [Cafe Zondag](https://www.cafezondag.nl): Great lunch, also veggie, and in case Friday-evening are ever a thing again, cool place to go to.
+* [Toscanella](https://www.toscanellaapuana.nl/nl/): Real Italians, making real focaccia's, pizza's, etc.
+* Cato by Cato: Best place for big, healthy, cheap box of food (Stenenbrug 9A).
+* [Levantini](https://www.levantinimaastricht.nl): Great Israeli lunch, best falafel in town.
+* [Brandweerkantine](https://brandweerkantine.nl/en/frontpage-en/): Good lunch, not always opened for take away.
+* [Vers.](https://versmaastricht.nl): Coffee, croissants, salads, soups, etc.
+* [Saladbar](https://www.thesaladbarmaastricht.nl): Pokebowls and other kind a bowls.
