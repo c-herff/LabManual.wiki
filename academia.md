@@ -28,3 +28,10 @@ https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007007
 
 * Writing tips
 http://www.dansimons.com/resources/Simons_on_writing_1.5.pdf
+
+# Home office gems
+
+## Coffee
+* [Fixed Gear Coffee](https://fixedgearcoffee.com): Great coffee, bananabread, and must-see if you are into cycling.
+
+## Lunch
