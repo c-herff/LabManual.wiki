@@ -14,7 +14,7 @@ We use a variety of software and services, listed here
    * Zoom - Use your university e-mail to get access to the universities licence
    * [Microsoft Office](https://www.maastrichtuniversity.nl/support/ict-services/software/get-office-365-free) - Check the link to download/activate a full free Office package with your UM-account.
    * [Wifi](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaWiFiconnection)
-   * [VPN](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaVPNconnection)
+   * [VPN](https://login.ezproxy.ub.unimaas.nl/login?url=https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-CreateaVPNconnection) -> You'll be asked to login with your UM-account
    * [Printing](https://kb.icts.maastrichtuniversity.nl/display/ISM/ICTS+Servicedesk+Manuals#ICTSServicedeskManuals-Printing)
    * Fileserver (see [Data management](data))
    * For all ICT-related guides and contacts, [click here](https://www.maastrichtuniversity.nl/support/ict-services/manuals-and-information)
