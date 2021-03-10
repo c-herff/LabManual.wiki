@@ -10,11 +10,12 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 * [Organization & Administration](Organization) - Stuff to take care of and useful links.
 * [Forms and documents](forms)
 
-### Measurements and technical setup
+### Data and Experiments
 
 * [Programming](python) - We work in python alot, find out about our environment here.
 * [sEEG Recordings](sEEG) - Info about the measurements using sEEG electrodes.
 * [Data management](data) - How to acquire, save and process data.
+* [Code and software management](code_management) - Prevent losing code or having wrong software versions
 
 ### Academic
 
