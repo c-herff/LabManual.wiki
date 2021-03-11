@@ -23,7 +23,9 @@ And example code (it is that easy):
 In this case, the folders until n322_multicenter are existing, the folder 'env' will be created by conda. The packages are installed in the latest available version in conda, or in the version you specified. 
 
 **To start working in this environment** you command: 
+
 `conda activate /Users/jeroenhabets/Research/DBS_PREDICT/n322_multicenter/env`
 
 **To end working in the environment**, you command: 
+
 `conda deactivate`.
