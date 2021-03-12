@@ -19,7 +19,7 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 ### Academic
 
 * [Academic life](academia) - A reading list.
-* [Conferences](conferences) - we like to attend.
+* [Conferences](conferences) - and summer schools we like to attend.
 * [Collaborators](collabs)
 * [Exchanges and going abroad](abroad)
 * [Authorship and Open Science](openScience)
