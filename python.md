@@ -61,6 +61,8 @@ In this case, the folders until n322_multicenter are existing, the folder 'env' 
 
 `conda deactivate`.
 
+
+
 You can also create environment using the conda navigator app, although creating one from command line by `conda create --name myenv python` is preferred, as it creates an empty environment.
 
 Using environments also allows you to export an environment, so you can easily send it to someone else or install it on a new laptop
