@@ -7,18 +7,24 @@ There is a lot of good python IDEs. Christian and Maarten use Visual Studio Code
 
 Collection of python tutorials:
 * https://www.codecademy.com/learn/learn-python-3
-
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/), by Jake vd Plas, organised in Jupiter notebooks.
-
 *  Case Studies in Neural Data Analysis
 https://elifesciences.org/labs/f779833b/python-for-the-practicing-neuroscientist-an-online-educational-resource
-
 * Simple GUIs with TKinter https://realpython.com/python-gui-tkinter/
 
 ### Data visualization
 Visualizing your results and data is absolutely crucial for scientific progress. 
 * [Matplotlib](https://matplotlib.org/) can create beautiful figures in python.
 * [Fundamentals of data visualization](https://clauswilke.com/dataviz/index.html) is a very good read.
+
+### Python Style guide
+Python comes with a style guide called PEP or "Python Enhancement Proposal" to write clear and "pythonic" code. It's really important to adhere to these standard as much as possible.
+Why? Well, you might understand the code you've written today, but are you still able to understand it quickly when you come back to it in two months? Or, maybe more importantly, will someone else understand your code? This is especially important when helping someone to debug.
+* [Read a brief introduction here](https://realpython.com/python-pep8/)
+* [Find the complete styleguide here](https://www.python.org/dev/peps/pep-0008/) - It's a lot, but very worthy to give it a good scroll through
+* Styleguide don't show the overall code structure. I've written a quick template that's essential. [Find it here]()
+
+There are also plugins called linters that check you're code for adherence to the style guides. Personally, I'm not a big fan of them, because your clutter your screen and sometimes its better to not adhere to the style guide. Though, it can definitely help you to when starting.
 
 ### Version control
 Version control is a really good idea. We use git.
