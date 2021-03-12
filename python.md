@@ -51,6 +51,9 @@ And example code (it is that easy):
 
 `conda create --prefix /Users/jeroenhabets/Research/DBS_PREDICT/n322_multicenter/env python=3.7.3 pandas==0.24.0  scipy==1.3.0  numpy==1.16.4 matplotlib==3.1.0 statsmodels seaborn`
 
+You can also create environment using the conda navigator app, although creating one from command line by `conda create --name myenv python` is preferred, as it creates an empty environment. Using environments also allows you to export an environment, so you can easily send it to someone else or install it on a new laptop
+
+
 In this case, the folders until n322_multicenter are existing, the folder 'env' will be created by conda. The packages are installed in the latest available version in conda, or in the version you specified. 
 
 **To start working in this environment** you command: 
@@ -62,8 +65,4 @@ In this case, the folders until n322_multicenter are existing, the folder 'env' 
 `conda deactivate`.
 
 
-
-You can also create environment using the conda navigator app, although creating one from command line by `conda create --name myenv python` is preferred, as it creates an empty environment.
-
-Using environments also allows you to export an environment, so you can easily send it to someone else or install it on a new laptop
 
