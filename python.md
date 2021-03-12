@@ -22,7 +22,7 @@ Python comes with a style guide called PEP or "Python Enhancement Proposal" to w
 Why? Well, you might understand the code you've written today, but are you still able to understand it quickly when you come back to it in two months? Or, maybe more importantly, will someone else understand your code? This is especially important when helping someone to debug.
 * [Read a brief introduction here](https://realpython.com/python-pep8/)
 * [Find the complete styleguide here](https://www.python.org/dev/peps/pep-0008/) - It's a lot, but very worthy to give it a good scroll through
-* Styleguide don't show the overall code structure. I've written a quick template that's essential. [Find it here]()
+* Styleguide don't show the overall code structure. I've written a quick template that's essential. [Find it here](PEP8_python_code_structure_template)
 
 There are also plugins called linters that check you're code for adherence to the style guides. Personally, I'm not a big fan of them, because your clutter your screen and sometimes its better to not adhere to the style guide. Though, it can definitely help you to when starting.
 
@@ -60,4 +60,8 @@ In this case, the folders until n322_multicenter are existing, the folder 'env' 
 **To end working in the environment**, you command: 
 
 `conda deactivate`.
+
+You can also create environment using the conda navigator app, although creating one from command line by `conda create --name myenv python` is preferred, as it creates an empty environment.
+
+Using environments also allows you to export an environment, so you can easily send it to someone else or install it on a new laptop
 
