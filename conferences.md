@@ -15,12 +15,6 @@ accepts abstract
 7-9.6, fully virtual this year
 https://bcisociety.org/bci-meeting/
 
-# Summer Schools
-
-Especially in the early phase of your PhD, summer schools are an excellent opportunity to improve your skills on a topic that you will be using a lot in the next years. Find a useful summer school, and discuss with your PI which possibilities are there!
-
-* https://www.summerschoolsineurope.eu/search 
-* [NIN Summer School Amsterdam](https://summerschool.nin.nl)
 ## Neuroscience in general
 * Engineering in Medicine and Biology Conference
 accepts 4-page papers which are PubMed indexed
@@ -36,4 +30,11 @@ https://www.sfn.org/meetings
 ## Ideas
 To get most out of conferences. Here are a few ides:
 https://scicomm.plos.org/2018/07/24/how-to-get-the-most-out-of-a-scientific-conference/
+
+# Summer Schools
+
+Especially in the early phase of your PhD, summer schools are an excellent opportunity to improve your skills on a topic that you will be using a lot in the next years. Find a useful summer school, and discuss with your PI which possibilities are there!
+
+* https://www.summerschoolsineurope.eu/search 
+* [NIN Summer School Amsterdam](https://summerschool.nin.nl)
 
