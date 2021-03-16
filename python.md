@@ -16,6 +16,7 @@ https://elifesciences.org/labs/f779833b/python-for-the-practicing-neuroscientist
 Visualizing your results and data is absolutely crucial for scientific progress. 
 * [Matplotlib](https://matplotlib.org/) can create beautiful figures in python.
 * [Fundamentals of data visualization](https://clauswilke.com/dataviz/index.html) is a very good read.
+* [Color schemes](https://blog.datawrapper.de/which-color-scale-to-use-in-data-vis/) make a huge difference.
 
 ### Python Style guide
 Python comes with a style guide called PEP or "Python Enhancement Proposal" to write clear and "pythonic" code. It's really important to adhere to these standard as much as possible.
