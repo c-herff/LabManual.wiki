@@ -17,5 +17,6 @@ Experiments are usually implemented in python, even though LSL supports a lot of
 To visualize electrodes, we co-register pre-surgical MR (T1-weighted) and post-surgical CT images. This is done using [img_pipe](https://https://github.com/ChangLabUcsf/img_pipe)
 
 img_pipe requires freesurfer. To get that running on Windows (via the Windows Subsystem for Linux) you can use this script https://github.com/neurotechcenter/Freesurfer4Windows
+If you're unfamiliar with linux, this could help: https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners
 
 Jeremy (former lab-member) wrote a [tutorial](https://github.com/c-herff/LabManual/blob/main/img_pipe_guide.pdf) on how to get it running on google-cloud servers.
