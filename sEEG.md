@@ -13,6 +13,8 @@ To synchronize recordings between neural data and experiment design, we use [Lab
 
 Experiments are usually implemented in python, even though LSL supports a lot of different programming languages. For simple experiments, we often use [tkinter](https://docs.python.org/3/library/tkinter.html) (tutorial [here](https://realpython.com/python-gui-tkinter/)). Check out https://github.com/c-herff/LSL-Experiments for some example experiments. This [script](https://github.com/c-herff/LSL-Experiments/blob/master/receiveMarkers.py) connects to a marker stream and prints them out and is used for debugging. For more complex experiments, we have used Unity in the past.
 
+To get started on the data processing and analyis see [Getting Started scripts](https://github.com/c-herff/GettingStarted).
+
 ### Anatomical labeling
 To visualize electrodes, we co-register pre-surgical MR (T1-weighted) and post-surgical CT images. This is done using [img_pipe](https://https://github.com/ChangLabUcsf/img_pipe)
 
