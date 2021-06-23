@@ -7,7 +7,7 @@ A list of useful locations for a variety of administrative goals:
 * [MyUM](https://myum.unimaas.nl/) - Personal information, salary statements and reimbursements.
 * [PhDTrack](https://mhens.track.maastrichtuniversity.nl/Public/login) - As PhD student, you're required to write a project proposal and track progress over time, you can do so here.
 * [Intranet](https://intranet.maastrichtuniversity.nl/en) - Looking for more information? Try intranet.
-* [ICT services](FHML-ICT-Support@maastrichtuniversity.nl) - If you have IT related questions, ranging from needing equipment/software to something not working correctly, e-mail our ICT service. They are really helpful :). This e-mail is the general IT department of FHML, for a list of all different IT services, see [here](https://kb.icts.maastrichtuniversity.nl/display/ISM/IT+Support)
+* [ICT services](FHML-ICT-Support@maastrichtuniversity.nl) - If you have IT related questions, ranging from needing equipment/software to something not working correctly, e-mail our ICT service. They are really helpful :). This e-mail is the general IT department of FHML. For a list of all different IT services, see [here](https://kb.icts.maastrichtuniversity.nl/display/ISM/IT+Support)
 
 
 
