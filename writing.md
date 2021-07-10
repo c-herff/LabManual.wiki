@@ -7,3 +7,6 @@
   * Introduce the unsolved problem and clearly explain why it is a problem.
   * To solve this problem, we have some clever new ideas, and here they are!
   * Summarize the results, ending with a sentence or two that encapsulate their importance (and your excitement!).
+
+* 10-Rules for writing productivity https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006379
+* Structuring Papers https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
