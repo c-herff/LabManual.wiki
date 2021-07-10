@@ -18,6 +18,7 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 ### Academic
 
+* [Writing](writing) - Writing is hard, here are some tipps that might help
 * [Academic life](academia) - A reading list.
 * [Conferences](conferences) - and summer schools we like to attend.
 * [Collaborators](collabs)
