@@ -1,0 +1,9 @@
+# Writing
+
+* Nature Guidelines on writing an abstract are very useful https://www.nature.com/documents/nature-summary-paragraph.pdf
+
+* Structure for Intro Paragraph:
+  * Begin with a historical background: where do the main ideas in the paper come from?
+  * Introduce the unsolved problem and clearly explain why it is a problem.
+  * To solve this problem, we have some clever new ideas, and here they are!
+  * Summarize the results, ending with a sentence or two that encapsulate their importance (and your excitement!).
