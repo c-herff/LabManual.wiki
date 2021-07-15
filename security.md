@@ -13,6 +13,7 @@ It is very important that the recorded data stays with the people that are allow
 * **Publishing publicly available data**, use [DataverseNL](https://dataverse.nl), login with your MU-log in.
 
 Note that you should be even more careful when using data in a WMO project. Be sure you update yourself on the regulations.
+***
 
 ### How to keep your data safe
 The worst thing that can happen is losing data because of a broken laptop or malware attack. To prevent this, here are 3 simple rules that are very important to keep your work and personal data safe.
@@ -22,6 +23,8 @@ The worst thing that can happen is losing data because of a broken laptop or mal
 * **Back-up your data!** - Hardrives can fail unexpectedly, and ransomware attack will always surprise you. In the case of such event, you will save yourself a heartattack when you remember you have a backup of your data. The most secure back-up strategy is: two back-ups _onsite_, one backup _offsite_. This means that you have two (external) harddrives at home that have copies of your data. In addition, you also need a remote place, such as Google Drive, Dropbox or Surfdrive. By organizing it this way, you will even keep your data when you house burns down or floods. To be absolutely sure, make sure that at least on data location is not directly connected to your laptop. If you were to catch some ransomware, it can not spread to the disconnected datalocation. In any case, this will require an investment, but very well worth it. A good start is to have at least a backup, be it an external hardrive or cloud service. A back-up program recommended by the IT services is [Iperius backup](https://www.iperiusbackup.com/)
 
 * **Use a password manager** - You can't remember all passwords, so you likely use the same password for different places. This is very dangerous; if there is a data breach at some service you use, ALL your accounts are at risk! (You can check here if your data is breach somewhere: [Have I been Pwned?](https://haveibeenpwned.com/). To solve this, it is highly recommended to use a password manager. This will remember and autofill your passwords. In the case that your data is breached, you only have to change a single password. Additionally, the autofill option only works on the specified websites, so if someone tries to steal your data with a fake website, you get an extra warning because the autofill doesn't work! Lastly, you can store very long and hard to guess passwords, because you don't need to remember them anyway. I personally use [Dashlane](https://www.dashlane.com/), but there are many others as well (Bitwaden, 1Password, Lastpass or Keepass)
+
+***
 
 Lastly, two more tips:
 1) Do not click links in e-mails, unless you absolutely have to
