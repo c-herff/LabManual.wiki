@@ -14,9 +14,8 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 * [Programming](python) - We work in python alot, find out about our environment here.
 * [sEEG Recordings](sEEG) - Info about the measurements using sEEG electrodes.
-* [Data management](data) - How to acquire, save and process data.
 * [Project Management](projectmanagement) - Tips and Tricks to organise your work
-* [(Data) Security](security) - Guidelines for basic data backup and security
+* [Data Management and Security](security) - Guidelines for basic data backup and security
 
 ### Academic
 
