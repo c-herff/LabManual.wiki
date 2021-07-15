@@ -4,8 +4,7 @@ Something everybody has to deal with is project organisation and management. Bel
 
 ### Folder structure
 
-We recommend to use a seperate folder per `project`, and contain everything within this folder. Strictly so, that when you share the complete folder with someone else, that he/she can immideately to this. This means that, aside from all the relevant files, the folder should also have its own programming `environment` (like `conda` for `python`). Dependencies should also point to each other relatively, so (in python) instead of using an absolute path (`C:/users/projects/project_1/data/your_data_file.xdf`) use a relative path: `../data/your_data_file.xdf`. Doing this will make sure that the code works wherever you move it to.
-All files you save should also be in this project folder, such as figures and results. 
+We recommend to use a seperate folder per `project`, and contain everything within this folder. Strictly so, that when you share the complete folder with someone else, that he/she can immideately to this. This means that, aside from all the relevant files, the folder should also have its own programming `environment` (like `conda` for `python`). Dependencies should also point to each other relatively, so (in python) instead of using an absolute path (`C:/users/projects/project_1/data/your_data_file.xdf`) use a relative path: `../data/your_data_file.xdf`. Doing this will make sure that the code works wherever you move it to. Note that you should only save processed data on your personal computer, see [Data management and Security](security). All files you save should also be in this project folder, such as figures and results. 
 Combining this, we recommend the following structure to start with:
 
 * Projects
