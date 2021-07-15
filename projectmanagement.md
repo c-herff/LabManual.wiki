@@ -15,7 +15,8 @@ Combining this, we recommend the following structure to start with:
     * results
     * documents
     * code
-
+  * Project_2
+    * ...
 
 ***
 ### General tips
