@@ -20,9 +20,9 @@ Combining this, we recommend the following structure to start with:
 ***
 ### General tips
 
-**The inbox folder**
+**The inbox folder** -
 Sometimes, you're short on time, or occupied with something else than data organisation. To prevent either a cluttered computer or you getting distracted, you can create or dedicate an inbox folder. If you are not sure where to save a specific document right this moment, throw it in your inbox folder. That way you can continue your work without getting distracted. Make sure to have a weekly moment to organise your inboxes.
 
-**The archive folder**
+**The archive folder** -
 After a while, you will have some projects that are currently not progressing, but might still be important in the future. To prevent your folders getting cluttered with irrelevant files, you can create an `archive` folder in any folder you are working in. Any files that are not important right now, but might be useful later can be moved there. In that case, you keep the overview to the currently relevant files, and still be able to retrieve older files later on.
 
