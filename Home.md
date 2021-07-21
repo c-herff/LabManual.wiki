@@ -12,16 +12,17 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 
 ### Data and Experiments
 
-* [Programming](python) - We work in python alot, find out about our environment here.
-* [sEEG Recordings](sEEG) - Info about the measurements using sEEG electrodes.
+* [Programming](python) - We work in python a lot, find out about our environment here
+* [sEEG Recordings](sEEG) - Info about the measurements using sEEG electrodes
 * [Project Management](projectmanagement) - Tips and Tricks to organise your work
 * [Data Management and Security](security) - Guidelines for basic data backup and security
 
 ### Academic
 
-* [Writing](writing) - Writing is hard, here are some tipps that might help
-* [Academic life](academia) - A reading list.
-* [Conferences](conferences) - and summer schools we like to attend.
+* [Writing](writing) - Writing is hard, here are some tips that might help
+* [Literature](Literature) - Literature is huge, here some useful tools
+* [Academic life](academia) - A reading list
+* [Conferences](conferences) - and summer schools we like to attend
 * [Collaborators](collabs)
 * [Exchanges and going abroad](abroad)
 * [Authorship and Open Science](openScience)
