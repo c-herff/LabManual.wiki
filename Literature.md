@@ -7,11 +7,11 @@ Managing and staying up-to-date on literature is an important part of doing rese
 ### Searching
 There are many tools and websites available for searching literature, however, we quickly came to a consensus on our favourites.
 
-**Google Scholar** - Usually the first step for searching relevant papers with keywords
+[**Google Scholar**](https://scholar.google.com/) - Usually the first step for searching relevant papers with keywords
 
-**PubMed** - More advanced biomedical literature search
+[**PubMed**](https://pubmed.ncbi.nlm.nih.gov/) - More advanced biomedical literature search
 
-**Connected Papers** - Easily find similar papers to your initial reference paper and create a visual overview
+[**Connected Papers**](https://www.connectedpapers.com/) - Easily find similar papers to your initial reference paper and create a visual overview
 
 ***
 
@@ -33,11 +33,11 @@ Although being aware of new research in your area is vital, the methods for doin
 
 **Social media: Twitter, LinkedIn, Slack** - This is more relevant than I myself expected, particularly useful for staying up-to-date passively
 
-**PubMed** - Subscribe to particular keywords and get updates by email (can also be applied to other search engines)
+[**PubMed**](https://pubmed.ncbi.nlm.nih.gov/advanced/) - Subscribe to particular keywords and get updates by email (can also be applied to other search engines)
 
-**Connected Papers** - The colour in the graph clearly indicates new work, the ‘derivative works’ button is particularly useful for this purpose 
+[**Connected Papers**](https://www.connectedpapers.com/) - The colour in the graph clearly indicates new work, the ‘derivative works’ button is particularly useful for this purpose 
 
-**ResearchGate** - Particularly useful for following the work of specific authors
+[**ResearchGate**](https://www.researchgate.net/) - Particularly useful for following the work of specific authors
 
 [**Read by QxMD**](https://play.google.com/store/apps/details?id=com.qxmd.readbyqxmd&hl=en) - Personalized digital journal: provides a single place to keep up with new research, read topic reviews and search PubMed
 
