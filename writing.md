@@ -10,6 +10,7 @@
   * To solve this problem, we have some clever new ideas, and here they are!
   * Summarize the results, ending with a sentence or two that encapsulate their importance (and your excitement!).
 
+
 * Guides to Scientific Writing by Thomas M. Annesley:
   * [Title](https://github.com/c-herff/LabManual/blob/writing_pdfs/title.pdf)
   * [Abstract](https://github.com/c-herff/LabManual/blob/writing_pdfs/abstract.pdf)
