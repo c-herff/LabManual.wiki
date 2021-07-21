@@ -39,6 +39,6 @@ Although being aware of new research in your area is vital, the methods for doin
 
 **ResearchGate** - Particularly useful for following the work of specific authors
 
-**[Read by QxMD]**(https://play.google.com/store/apps/details?id=com.qxmd.readbyqxmd&hl=en) - Personalized digital journal: provides a single place to keep up with new research, read topic reviews and search PubMed
+[**Read by QxMD**](https://play.google.com/store/apps/details?id=com.qxmd.readbyqxmd&hl=en) - Personalized digital journal: provides a single place to keep up with new research, read topic reviews and search PubMed
 
 **Recommendations from your reference manager** - May be useful to some degree
