@@ -10,3 +10,6 @@
 
 * 10-Rules for writing productivity https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006379
 * Structuring Papers https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
+
+* Guides to Scientific Writing by Thomas M. Annesley
+
