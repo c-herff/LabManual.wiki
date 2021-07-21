@@ -12,11 +12,11 @@
 * Structuring Papers https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
 
 * Guides to Scientific Writing by Thomas M. Annesley
-* * [Title](https://github.com/c-herff/LabManual/blob/writing_pdfs/title.pdf)
-* * [Abstract](https://github.com/c-herff/LabManual/blob/writing_pdfs/abstract.pdf)
-* * [Introduction](https://github.com/c-herff/LabManual/blob/writing_pdfs/introduction.pdf)
-* * [Methods](https://github.com/c-herff/LabManual/blob/writing_pdfs/methods.pdf)
-* * [Results](https://github.com/c-herff/LabManual/blob/writing_pdfs/results.pdf)
-* * [Discussion](https://github.com/c-herff/LabManual/blob/writing_pdfs/discussion.pdf)
+  * [Title](https://github.com/c-herff/LabManual/blob/writing_pdfs/title.pdf)
+  * [Abstract](https://github.com/c-herff/LabManual/blob/writing_pdfs/abstract.pdf)
+  * [Introduction](https://github.com/c-herff/LabManual/blob/writing_pdfs/introduction.pdf)
+  * [Methods](https://github.com/c-herff/LabManual/blob/writing_pdfs/methods.pdf)
+  * [Results](https://github.com/c-herff/LabManual/blob/writing_pdfs/results.pdf)
+  * [Discussion](https://github.com/c-herff/LabManual/blob/writing_pdfs/discussion.pdf)
 
 
