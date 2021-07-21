@@ -7,11 +7,9 @@ Managing and staying up-to-date on literature is an important part of doing rese
 ### Searching
 There are many tools and websites available for searching literature, however, we quickly came to a consensus on our favourites.
 
-[**Google Scholar**](https://scholar.google.com/) - Usually the first step for searching relevant papers with keywords
-
-[**PubMed**](https://pubmed.ncbi.nlm.nih.gov/) - More advanced biomedical literature search
-
-[**Connected Papers**](https://www.connectedpapers.com/) - Easily find similar papers to your initial reference paper and create a visual overview
+*[**Google Scholar**](https://scholar.google.com/) - Usually the first step for searching relevant papers with keywords
+*[**PubMed**](https://pubmed.ncbi.nlm.nih.gov/) - More advanced biomedical literature search
+*[**Connected Papers**](https://www.connectedpapers.com/) - Easily find similar papers to your initial reference paper and create a visual overview
 
 ***
 
