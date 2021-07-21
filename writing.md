@@ -12,5 +12,5 @@
 * Structuring Papers https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
 
 * Guides to Scientific Writing by Thomas M. Annesley
-* * [Abstract](blob/writing_pdfs/abstract.pdf)
+* * [Abstract](/writing_pdfs/abstract.pdf)
 
